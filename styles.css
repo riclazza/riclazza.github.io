@@ -182,3 +182,5 @@ kbd { font-family: var(--font-mono); font-size: 11px; padding: 1px 5px; border: 
 .lang b, .lang a { padding: 6px 10px; text-decoration: none; font-weight: 500; }
 .lang b { background: var(--ink); color: var(--bg); }
 .lang a:hover { background: var(--bg); }
+
+html[lang="en"] .epg-bar.live::after { content: "ON AIR"; }
