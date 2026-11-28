@@ -181,7 +181,7 @@ kbd { font-family: var(--font-mono); font-size: 11px; padding: 1px 5px; border: 
 .lang b { background: var(--ink); color: var(--bg); }
 .lang a:hover { background: var(--bg); }
 
-html[lang="en"] .epg-bar.live::after { content: "ON AIR"; }
+html[lang="en"] .epg-bar.live:not(.narrow)::after { content: "ON AIR"; }
 
 /* Short programmes: title sits to the left of the bar */
 .epg-bar.narrow { overflow: visible; padding: 0; justify-content: center; }
