@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Riccardo Lazzari</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="description" content="Riccardo Lazzari, sviluppatore Web e HbbTV a Milano.">
+<meta name="description" content="Riccardo Lazzari, AdTech Specialist in Publitalia '80 e sviluppatore Web e HbbTV.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
@@ -30,10 +30,10 @@
 <main id="top">
   <div class="hero">
     <div class="wrap">
-      <div class="onair"><span class="dot"></span> In onda · Kineton per Warner Bros. Discovery</div>
+      <div class="onair"><span class="dot"></span> In onda · AdTech Specialist in Publitalia '80</div>
       <h1>Riccardo <span class="last">Lazzari</span></h1>
-      <p class="role">Sviluppatore Web &amp; HbbTV</p>
-      <p class="lede">Costruisco applicazioni per la TV connessa e per il web. Dal 2008 lavoro tra software, broadcast e domotica: oggi sviluppo app HbbTV per l'advertising di Warner Bros. Discovery in area EMEA, con architetture microfrontend in JavaScript, React e servizi AWS.</p>
+      <p class="role">AdTech Specialist · Web &amp; HbbTV</p>
+      <p class="lede">Lavoro sulla pubblicità digitale e sulla TV connessa. In Publitalia '80 seguo l'AdTech e il programmatic del gruppo Mediaset: supporto tecnico, troubleshooting su Google Ad Manager e automazioni sui dati. Prima ho sviluppato app HbbTV per l'advertising di Warner Bros. Discovery e, dal 2008, software per broadcast e domotica.</p>
       <div class="hero-meta">
         <span>Milano / Arconate</span>
         <span>18 anni nel settore</span>
@@ -66,6 +66,15 @@
       </div>
       <div class="skills">
         <div class="skill-group">
+          <h3>AdTech &amp; programmatic</h3>
+          <div class="chips">
+            <span class="chip">Google Ad Manager</span><span class="chip">GPT</span><span class="chip">Google IMA SDK</span>
+            <span class="chip">VAST · VMAP · VPAID</span><span class="chip">OpenRTB</span><span class="chip">DAI</span>
+            <span class="chip">Early Break Notification</span><span class="chip">IAB TCF v2.2</span>
+            <span class="chip">Amazon DSP</span><span class="chip">DV360</span><span class="chip">The Trade Desk</span><span class="chip">Permutive</span>
+          </div>
+        </div>
+        <div class="skill-group">
           <h3>Front-end &amp; app</h3>
           <div class="chips">
             <span class="chip">JavaScript ES6</span><span class="chip">React</span><span class="chip">React Native</span>
@@ -78,14 +87,14 @@
           <div class="chips">
             <span class="chip">HbbTV</span><span class="chip">Microfrontend</span><span class="chip">Dynamic Ad Insertion</span>
             <span class="chip">EPG</span><span class="chip">L-Shape</span><span class="chip">CMP</span>
-            <span class="chip">iDTV / STB</span><span class="chip">DGTVi · TivùSat</span>
+            <span class="chip">Tizen · webOS</span><span class="chip">iDTV / STB</span><span class="chip">DGTVi · TivùSat</span>
           </div>
         </div>
         <div class="skill-group">
-          <h3>Back-end, cloud &amp; strumenti</h3>
+          <h3>Back-end, cloud &amp; automazione</h3>
           <div class="chips">
-            <span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">NestJS</span>
-            <span class="chip">MongoDB</span><span class="chip">AWS S3 · CloudFront · Lambda</span>
+            <span class="chip">Python</span><span class="chip">Node.js</span><span class="chip">n8n</span><span class="chip">Express</span><span class="chip">NestJS</span>
+            <span class="chip">MongoDB</span><span class="chip">AWS S3 · CloudFront · Lambda</span><span class="chip">Google Cloud Storage</span><span class="chip">API REST · SOAP</span>
             <span class="chip">Docker</span><span class="chip">Git</span><span class="chip">GNU/Linux</span>
             <span class="chip">Automation testing</span><span class="chip">Penetration testing</span><span class="chip">Scrum</span>
           </div>
@@ -172,7 +181,24 @@
 
   var jobs = [
     {
-      from: [2022, 4], to: null, place: "Milano",
+      from: [2025, 7], to: null, place: "Milano",
+      role: "AdTech Specialist", short: "AdTech · Publitalia '80", co: "Publitalia '80 S.p.A.",
+      groups: [
+        { title: "AdTech e programmatic · Mediaset, Publitalia, Mediamond", items: [
+          "Supporto tecnico di primo e secondo livello sulle campagne digitali",
+          "Troubleshooting su Google Ad Manager e debug su web, mobile, Smart TV (Tizen, webOS) e HbbTV",
+          "Pubblicità video e programmatic: VAST, VMAP, VPAID, OpenRTB, Google IMA SDK, GPT, DAI ed Early Break Notification",
+          "Consenso IAB TCF v2.2 e deal con le DSP: Amazon DSP, DV360, The Trade Desk"
+        ]},
+        { title: "Automazione e dati", items: [
+          "Automazioni e pipeline dati in Python, Node.js e n8n",
+          "Integrazioni con le API SOAP e REST di Google Ad Manager, Google Cloud Storage, AWS Lambda e Permutive"
+        ]}
+      ],
+      tags: ["Google Ad Manager", "Programmatic", "VAST · VMAP", "OpenRTB", "Python", "n8n"]
+    },
+    {
+      from: [2022, 4], to: [2025, 6], place: "Milano",
       role: "Sviluppatore Web e HbbTV per Warner Bros. Discovery",
       short: "Web & HbbTV · WBD", co: "Kineton S.r.l.",
       groups: [
@@ -241,7 +267,7 @@
   jobs.forEach(function (j) {
     var a = y(j.from), b = y(j.to);
     html += '<div class="epg-row"><div class="epg-ch"><b>' + esc(j.co) + '</b>' + fmt(j.from) + ' – ' + fmt(j.to) + '</div>' +
-      '<div class="epg-track"><div class="epg-bar' + (j.to ? '' : ' live') + '" style="left:' + pct(a) + ';width:calc(' + pct(b) + ' - ' + pct(a) + ')" title="' + esc(j.role) + '">' + esc(j.short) + '</div></div></div>';
+      '<div class="epg-track"><div class="epg-bar' + (j.to ? '' : ' live') + ((b - a) / (END - START) < 0.2 ? ' narrow' : '') + '" style="left:' + pct(a) + ';width:calc(' + pct(b) + ' - ' + pct(a) + ')" title="' + esc(j.role) + '"><span>' + esc(j.short) + '</span></div></div></div>';
   });
   var ticks = "";
   for (var t = START; t <= END; t += 2) ticks += '<span style="left:' + pct(t) + '">' + t + '</span>';

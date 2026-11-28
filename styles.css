@@ -134,7 +134,7 @@ h2 { font-family: var(--font-display); font-weight: 700; font-size: clamp(24px, 
 @media (max-width: 720px) { .job { grid-template-columns: 1fr; gap: 12px; padding: 20px; } }
 
 /* ---------- Skills ---------- */
-.skills { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .skill-group { padding: 22px; border-radius: 14px; background: var(--surface); border: 1px solid var(--line); }
 .skill-group h3 { font-family: var(--font-mono); font-weight: 500; font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -184,3 +184,8 @@ kbd { font-family: var(--font-mono); font-size: 11px; padding: 1px 5px; border: 
 .lang a:hover { background: var(--bg); }
 
 html[lang="en"] .epg-bar.live::after { content: "ON AIR"; }
+
+/* Short programmes: title sits to the left of the bar */
+.epg-bar.narrow { overflow: visible; padding: 0; justify-content: center; }
+.epg-bar.narrow span { position: absolute; right: calc(100% + 10px); color: var(--ink); }
+.epg-bar.narrow.live::after { content: ""; margin: 0; padding: 0; width: 8px; height: 8px; border-radius: 50%; background: #fff; }
